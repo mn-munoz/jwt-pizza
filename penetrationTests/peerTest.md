@@ -271,6 +271,6 @@ The decoded message:
 
 
 
-# Learnings
+# Summary of Learnings:
 
 Something that we both learned by doing this assigment is that there is more about securing a website that we orignially thought. Specifically how intercepting a request might look like, SLQ injections, and securing login in both fontend and backend. It is important to do penetration testing in your own websites to ensure basic security, and we also learned the value of having a trusted peer also doing a penetration test, as they can see vulnerabilities that you did not. In this assimgnet we learned the value of developing the software with a defensive mindset in order to prioritize web security at the very begining of development. 
